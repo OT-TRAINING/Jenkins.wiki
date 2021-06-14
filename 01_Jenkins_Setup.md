@@ -15,11 +15,11 @@ sudo apt install default-jdk
 First, add the key for Jenkins
 
 ```shell
- wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -
+wget -q -O - https://pkg.jenkins.io/debian-stable/jenkins.io.key | sudo apt-key add -
 wget -q -O - http://pkg.jenkins-ci.org/debian/jenkins-ci.org.key | sudo apt-key add -
 ```
 
-Then add the repository to Debian source list
+Then add the repository to the Debian source list
 
 ```shell
 sudo sh -c 'echo deb http://pkg.jenkins-ci.org/debian-stable binary/ > /etc/apt/sources.list.d/jenkins.list'
