@@ -47,7 +47,7 @@ Access the service on http://<server_ip>:8080
 
 You should see the Unlock Jenkins screen, which displays the location of the initial password:
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/unlock-jenkins.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png)
 
 In the terminal window, use the cat command to display the password:
 
@@ -57,11 +57,11 @@ sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 
 The next screen presents the option of installing suggested plugins or selecting specific plugins:
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/customize_jenkins_screen_two.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/customize_jenkins_screen_two.png)
 
 We’ll click the Install suggested plugins option, which will immediately begin the installation process:
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/jenkins_plugin_install_two.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins_plugin_install_two.png)
 
 ## Installing Maven
 
