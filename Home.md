@@ -1,10 +1,10 @@
 ## Jenkins
 
-A handy guide to learn and set up Jenkins in a simple way. This tutorial contains & covers many aspects of Jenkins. 
+A handy guide to learn and set up Jenkins in a simple way. This tutorial contains & covers many aspects of Jenkins.
 
 ### Labs
 
-Please find below Jenkins labs 
+Please find below Jenkins labs with respective sub-topics.
 
 * [Jenkins setup](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup)
     - [Jenkins setup - Debian based](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#manual-jenkins-setup)
