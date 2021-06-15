@@ -9,7 +9,13 @@ Please find below Jenkins labs
 * [Jenkins setup](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup)
     - [Jenkins setup - Debian based](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#manual-jenkins-setup)
     - [Setup Jenkins using Docker](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installing-jenkins-using-docker)
+
 * [Manage Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins)
+    - [Configuring the team name in Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins#configuring-the-team-name-in-jenkins)
+    - [Configure Jenkins with Domain Name](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins#configure-jenkins-with-domain-name)
+    - [Restricting Jenkins with convention](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins#restricting-jenkins-with-convention)
+    - [Enabled Maven and Java Support](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins#enabled-maven-and-java-support)
+
 * [Manage project]()
     - [Freestyle Job which will execute at every 5 min](https://github.com/OT-TRAINING/Jenkins/wiki/03_Manage_Projects#freestyle-job-which-will-execute-at-every-5-min)
     - [Jenkins Job modification to run only when a new commit is made](https://github.com/OT-TRAINING/Jenkins/wiki/03_Manage_Projects#jenkins-job-modification-to-run-only-when-a-new-commit-is-made)
