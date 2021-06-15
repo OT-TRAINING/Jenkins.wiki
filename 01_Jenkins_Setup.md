@@ -1,8 +1,17 @@
-## Jenkins Setup
+# Jenkins setup 
+
+This tutorial contains the following part, you can consider and follow anyone of the Jenkins setup part that you are comfortable with or depending on the resources -
+- [Jenkins setup - Debian based](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup/#manual-jenkins-setup)
+- [Setup Jenkins using Docker](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installing-jenkins-using-docker)
+
+## Manual Jenkins setup
+
+### Install Jenkins - Debian
 
 In this lab we will explore installing Jenkins:
 - Install Jenkins using the apt package manager.
-- Uninstall Jenkins.
+- Web interface to configure Jenkins
+- Install maven
 
 **Jenkins has a dependency on Java, please check if it is installed or not. If it is not installed install it by**
 
