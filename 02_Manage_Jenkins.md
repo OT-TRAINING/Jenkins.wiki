@@ -11,7 +11,7 @@ In this lab we will explore how we can update Jenkins settings to better utilize
 
 - Go to Manage Jenkins > Manage Plugins and install the plugin called [Simple Theme](https://plugins.jenkins.io/simple-theme-plugin/).
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/simple-theme.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/simple-theme.png)
 
 - Once the plugin is installed, go to the Manage Jenkins > Configure System > Themes and paste this CSS, and change "Tony Stark" with the theme name.
 
@@ -28,19 +28,19 @@ In this lab we will explore how we can update Jenkins settings to better utilize
 }
 ```
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/theme-css.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/theme-css.png)
 
 - Save and reload the page
 
 Once the pages is reloaded let's validate that changes have been made or not
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/custom-name.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/custom-name.png)
 
 ### Configure Jenkins with Domain Name
 
 - Go to Manage Jenkins > Configure System > Jenkins Location and add the domain name on which you want to access the Jenkins
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/jenkins-url.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-url.png)
 
 - Add the domain entry in /etc/host file
 
@@ -50,28 +50,28 @@ sudo echo <your_jenkins_ip> <team>.salesforce.com >> /etc/hosts
 
 Validate the jenkins by opening with http://<team>.salesforce.com:8080 in your browser
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/jenkins-url2.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-url2.png)
 
 ### Restricting Jenkins with convention
 
 - Go to Manage Jenkins > Configure System > Restrict project naming and give the pattern like this
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/restrict-naming.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/restrict-naming.png)
 
 Validate the configuration changes by creating a project
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/project-name-validation.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/project-name-validation.png)
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/project-name-validation2.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/project-name-validation2.png)
 
 ### Enabled Maven and Java Support
 
 - Go to Manage Jenkins > Global Tool Configuration > JDK
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/jdk.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jdk.png)
 
 - Enter the username and password for the oracle account
 
 - Go to Manage Jenkins > Global Tool Configuration > Maven
 
-![](https://github.com/Opstree-Learning/jenkins-lab/blob/master/screenshots/maven.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/maven.png)
