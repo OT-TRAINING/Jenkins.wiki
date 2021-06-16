@@ -48,6 +48,12 @@ Please find below Jenkins labs with respective sub-topics.
    - [Git Branches Dynamic Fetch](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins#git-branches-dynamic-fetch)
 
 * [Authentication and Authorization]()
+   - [Pre-requisites](https://github.com/OT-TRAINING/Jenkins/wiki/05_Authentication_and_Authorization#pre-requisites)
+   - [Create User in Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/05_Authentication_and_Authorization#create-user-in-jenkins)
+   - [Creating Groups in Jenkins and assigning people to Group](https://github.com/OT-TRAINING/Jenkins/wiki/05_Authentication_and_Authorization#creating-groups-in-jenkins-and-assigning-people-to-group)
+   - [Giving Access to Dev And DevOps group to users](https://github.com/OT-TRAINING/Jenkins/wiki/05_Authentication_and_Authorization#giving-access-to-dev-and-devops-group-to-users)
+   - [Dev User with Edit Access on Job](https://github.com/OT-TRAINING/Jenkins/wiki/05_Authentication_and_Authorization#dev-user-with-edit-access-on-job)
+
 * [Agents]()
 * [Code Quality]()
 * [Continuous Integration]()
