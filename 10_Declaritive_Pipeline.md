@@ -19,7 +19,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/Opstree-Learning/jenkins-lab'
+               git 'https://github.com/OT-TRAINING/Jenkins'
             }
         }
     }
@@ -36,7 +36,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/Opstree-Learning/jenkins-lab'
+               git 'https://github.com/OT-TRAINING/Jenkins'
             }
         }
         stage("Code Stability") {
@@ -58,7 +58,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/Opstree-Learning/jenkins-lab'
+               git 'https://github.com/OT-TRAINING/Jenkins'
             }
         }
         stage("Code Stability") {
@@ -86,7 +86,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/Opstree-Learning/jenkins-lab'
+               git 'https://github.com/OT-TRAINING/Jenkins'
             }
         }
         stage("Code Stability") {
@@ -118,7 +118,7 @@ pipeline {
     stages {
         stage("Clonning the codebase") {
             steps {
-               git 'https://github.com/Opstree-Learning/jenkins-lab'
+               git 'https://github.com/OT-TRAINING/Jenkins'
             }
         }
         stage("Code Stability") {
