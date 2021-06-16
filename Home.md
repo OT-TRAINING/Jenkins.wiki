@@ -39,7 +39,14 @@ Please find below Jenkins labs with respective sub-topics.
     - [Workspace Cleanup Downstream Job](https://github.com/OT-TRAINING/Jenkins/wiki/03_Manage_Projects#workspace-cleanup-downstream-job)
     - [Build History Changes](https://github.com/OT-TRAINING/Jenkins/wiki/03_Manage_Projects#build-history-changes)
     - [Branch as a Parameter modifications](https://github.com/OT-TRAINING/Jenkins/wiki/03_Manage_Projects#branch-as-a-parameter-modifications)
+
 * [Playing with plugins]()
+   - [Create a folder using the Folder plugin](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins#create-a-folder-using-the-folder-plugin)
+   - [Configuring a Maven Job](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins#configuring-a-maven-job)
+   - [Installing Build Monitor Plugin](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins#installing-build-monitor-plugin)
+   - [Installing Monitoring Plugin](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins#installing-build-monitor-plugin)
+   - [Git Branches Dynamic Fetch](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins#git-branches-dynamic-fetch)
+
 * [Authentication and Authorization]()
 * [Agents]()
 * [Code Quality]()
