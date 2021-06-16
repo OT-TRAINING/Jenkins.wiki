@@ -26,7 +26,7 @@ Please find below Jenkins labs with respective sub-topics.
     - [Manual Jenkins setup](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#manual-jenkins-setup)
         - [Install Jenkins - Debian](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#install-jenkins---debian)
         - [Installation on Linux(Debian) System](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installation-on-linuxdebian-system)
-    - [Installing Maven](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installing-maven)
+        - [Installing Maven](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installing-maven)
     - [Advanced/Optional](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#advancedoptional)
         - [Installing Jenkins using Docker](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installing-jenkins-using-docker)
 
@@ -68,6 +68,11 @@ Please find below Jenkins labs with respective sub-topics.
        - [EC2 Agent as slave Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents#ec2-agent-as-slave-jenkins)
 
 * [Code Quality]()
+    - [Jenkins Job with Commit](https://github.com/OT-TRAINING/Jenkins/wiki/07_Code_Quality#jenkins-job-with-commit)
+    - [Code Stability Downstream Job](https://github.com/OT-TRAINING/Jenkins/wiki/07_Code_Quality#code-stability-downstream-job)
+    - [Code Quality Downstream Job](https://github.com/OT-TRAINING/Jenkins/wiki/07_Code_Quality#code-quality-downstream-job)
+    - [Slack and Email Notification](https://github.com/OT-TRAINING/Jenkins/wiki/07_Code_Quality#slack-and-email-notification)
+
 * [Continuous Integration]()
 * [Pipeline Section]()
 * [Declarative Pipeline]()
