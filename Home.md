@@ -1,5 +1,21 @@
 ## Jenkins
 
+### Overview
+* Please work in a group
+1. If we are remote, we have break-out rooms!
+2. We will be running a lot of instances
+3. Dev-ops is maddening
+
+* We will let a fun service decide your team name: http://creativityforyou.com/combomaker.html
+* Select a leader of your group, they will need a public Github account and generate a token.
+* The leader should provide a token to the administrator, via virtual chat, slack, or email.
+ 
+### Prerequisites
+* VM [ publicly accessible ]
+* local docker installation[ If not VM ]
+
+## Labs detail
+
 A handy guide to learn and set up Jenkins in a simple way. This tutorial contains & covers many aspects of Jenkins.
 
 ### Labs
