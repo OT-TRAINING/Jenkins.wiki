@@ -93,3 +93,8 @@ Please find below Jenkins labs with respective sub-topics.
     - [Adding Email and Slack Notifications](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline#adding-email-and-slack-notifications)
 
 * [Scripted Pipeline]()
+    - [Pipeline with Commit](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline#pipeline-with-commit)
+    - [Code Stability Checks](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline#code-stability-checks)
+    - [Code Quality Checks](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline#code-quality-checks)
+    - [Code Coverage Checks](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline#code-coverage-checks)
+    - [Main Function](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline#main-function)
