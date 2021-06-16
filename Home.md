@@ -55,6 +55,14 @@ Please find below Jenkins labs with respective sub-topics.
    - [Dev User with Edit Access on Job](https://github.com/OT-TRAINING/Jenkins/wiki/05_Authentication_and_Authorization#dev-user-with-edit-access-on-job)
 
 * [Agents]()
+   - [Pre-requisites](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents#pre-requisites)
+   - [Adding Jenkins Slave](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents#adding-jenkins-slave)
+   - [Restricting slave for one job at a time.](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents#restricting-slave-for-one-job-at-a-time)
+   - [Jenkins Job to print Node name](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents#jenkins-job-to-print-node-name)
+   - [Adding time duration on slave](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents#adding-time-duration-on-slave)
+   - [Advance](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents#advance)
+       - [EC2 Agent as slave Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents#ec2-agent-as-slave-jenkins)
+
 * [Code Quality]()
 * [Continuous Integration]()
 * [Pipeline Section]()
