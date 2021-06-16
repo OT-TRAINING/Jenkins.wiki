@@ -86,4 +86,10 @@ Please find below Jenkins labs with respective sub-topics.
     - [Pipeline Post Analysis](https://github.com/OT-TRAINING/Jenkins/wiki/09_Pipeline_Section#pipeline-post-analysis)
 
 * [Declarative Pipeline]()
+    - [Pipeline with Commit](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline#pipeline-with-commit)
+    - [Code Stability check-in Pipeline](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline#code-stability-check-in-pipeline)
+    - [Code Quality check in Pipeline](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline#code-quality-check-in-pipeline)
+    - [Code Coverage check-in Pipeline](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline#code-coverage-check-in-pipeline)
+    - [Adding Email and Slack Notifications](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline#adding-email-and-slack-notifications)
+
 * [Scripted Pipeline]()
