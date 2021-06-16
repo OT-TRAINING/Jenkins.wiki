@@ -23,8 +23,12 @@ A handy guide to learn and set up Jenkins in a simple way. This tutorial contain
 Please find below Jenkins labs with respective sub-topics.
 
 * [Jenkins setup](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup)
-    - [Jenkins setup - Debian based](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#manual-jenkins-setup)
-    - [Setup Jenkins using Docker](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installing-jenkins-using-docker)
+    - [Manual Jenkins setup](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#manual-jenkins-setup)
+        - [Install Jenkins - Debian](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#install-jenkins---debian)
+        - [Installation on Linux(Debian) System](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installation-on-linuxdebian-system)
+    - [Installing Maven](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installing-maven)
+    - [Advanced/Optional](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#advancedoptional)
+        - [Installing Jenkins using Docker](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installing-jenkins-using-docker)
 
 * [Manage Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins)
     - [Configuring the team name in Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins#configuring-the-team-name-in-jenkins)
