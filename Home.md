@@ -74,6 +74,10 @@ Please find below Jenkins labs with respective sub-topics.
     - [Slack and Email Notification](https://github.com/OT-TRAINING/Jenkins/wiki/07_Code_Quality#slack-and-email-notification)
 
 * [Continuous Integration]()
+    - [Adding a Downstream Job for Code Coverage Analysis](https://github.com/OT-TRAINING/Jenkins/wiki/08_Continous_Integration#adding-a-downstream-job-for-code-coverage-analysis)
+    - [Downstream project for Generating Artifact](https://github.com/OT-TRAINING/Jenkins/wiki/08_Continous_Integration#downstream-project-for-generating-artifact)
+    - [Notification](https://github.com/OT-TRAINING/Jenkins/wiki/08_Continous_Integration#notification)
+
 * [Pipeline Section]()
 * [Declarative Pipeline]()
 * [Scripted Pipeline]()
