@@ -11,8 +11,11 @@
 * The leader should provide a token to the administrator, via virtual chat, slack, or email.
  
 ### Prerequisites
+* Development and Testing knowledge
 * VM [ publicly accessible ]
 * local docker installation[ If not VM ]
+* Github Account
+
 
 ## Labs detail
 
