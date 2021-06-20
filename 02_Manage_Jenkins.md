@@ -115,3 +115,8 @@ Validate the configuration changes by creating a project
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/maven.png)
 
 <br />
+
+
+<br /> <br />
+
+### **<ins>Previous</ins>**: [Jenkins Setup](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Manage Projects](https://github.com/OT-TRAINING/Jenkins/wiki/03_Manage_Projects)
