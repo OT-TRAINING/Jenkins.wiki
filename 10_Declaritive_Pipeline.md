@@ -165,3 +165,11 @@ pipeline {
     }
 }
 ```
+
+<br />
+
+
+
+<br /> <br />
+
+### **<ins>Previous</ins>**: [Pipeline Section](https://github.com/OT-TRAINING/Jenkins/wiki/09_Pipeline_Section) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Scripted Pipeline](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline)
