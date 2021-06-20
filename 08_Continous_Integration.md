@@ -12,7 +12,11 @@ In this lab we will explore how we can implement Continuous Integration using Je
 
 - Create a freestyle Job name with "Code Coverage" and add your forked Github repo under the SCM section.
 
+<br />
+
 ![](https://github.com/Opstree-Learning/jenkins-lab/raw/master/screenshots/jenkins-code-checkout.png)
+
+<br />
 
 - Add this section in "Execute Shell"
 
@@ -20,25 +24,45 @@ In this lab we will explore how we can implement Continuous Integration using Je
 cd SampleJavaWebApp; mvn cobertura:cobertura
 ```
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-code-coverage-execute-shell.png)
+
+<br />
 
 - In "Post-build Actions" and select "Publish Cobertura Coverage Report"
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-code-coverage-report-trigger.png)
+
+<br />
 
 - You will see a report like this
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-code-coverage-report.png)
+
+<br />
 
 - Again Configure the "Code Checkout" and go to "Post-build Actions" and click on Build other Projects and add "Code Coverage" as a project
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-code-checkout-coverage.png)
+
+<br />
 
 ### Downstream project for Generating Artifact
 
 - Create a freestyle Job name with "Artifact Generation" and add your forked Github repo under the SCM section.
 
+<br />
+
 ![](https://github.com/Opstree-Learning/jenkins-lab/raw/master/screenshots/jenkins-code-checkout.png)
+
+<br />
 
 - Add this section in "Execute Shell"
 
@@ -46,15 +70,27 @@ cd SampleJavaWebApp; mvn cobertura:cobertura
 cd SampleJavaWebApp; mvn clean package
 ```
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-artifact-execute-shell.png)
+
+<br />
 
 - In "Post-build Actions" and select "Archive the Artifacts"
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-artifact-archive.png)
+
+<br />
 
 - Again Configure the "Code Checkout" and go to "Post-build Actions" and click on Build other Projects and add "Artifact Generation" as a project
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-artifact-post-build.png)
+
+<br />
 
 ### Notification
 
