@@ -38,7 +38,11 @@ pipeline {
 
 - Configure the Job and Add paramater in Jenkins with "NAME"
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-pipeline-parameter.png)
+
+<br />
 
 - Go to the "Pipeline" section and paste this snippet
 
@@ -59,7 +63,11 @@ pipeline {
 
 - Create a credential in Jenkins with secret text.
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-secret-text.png)
+
+<br />
 
 - Add another stage to print credentials
 
@@ -167,8 +175,11 @@ pipeline {
 
 - Configure the job and go to build triggers and these setting
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-build-periodically.png)
 
+<br />
 - Go to the "Pipeline" section and paste this snippet
 
 ```groovy
