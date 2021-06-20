@@ -159,3 +159,9 @@ In this lab we will explore how we can implement Continuous Integration using Je
 <br />
 
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-slack-trigger.png)
+
+
+
+<br /> <br />
+
+### **<ins>Previous</ins>**: [Agents](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Continous Integration](https://github.com/OT-TRAINING/Jenkins/wiki/08_Continous_Integration)
