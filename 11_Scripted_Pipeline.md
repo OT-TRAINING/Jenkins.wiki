@@ -204,3 +204,9 @@ def codeCoverage(dir) {
 ```
 
 <br />
+
+
+
+<br /> <br />
+
+### **<ins>Previous</ins>**: [Declaritive Pipeline](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline)
