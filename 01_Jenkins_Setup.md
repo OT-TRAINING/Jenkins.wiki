@@ -58,9 +58,10 @@ Access the service on http://<server_ip>:8080
 
 You should see the Unlock Jenkins screen, which displays the location of the initial password:
 
-![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png)
+<img src="https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png" width="80%" height="80%"/>
 
 In the terminal window, use the cat command to display the password:
+
 
 ```shell
 sudo cat /var/lib/jenkins/secrets/initialAdminPassword
