@@ -13,11 +13,7 @@ In this lab we will explore installing Jenkins:
 - Web interface to configure Jenkins
 - Install maven
 
-<br />
-
 **Jenkins has a dependency on Java, please check if it is installed or not. If it is not installed install it by**
-
-<br />
 
 ```shell
 sudo apt install default-jdk
