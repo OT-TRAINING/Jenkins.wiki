@@ -95,3 +95,9 @@ cd SampleJavaWebApp; mvn clean package
 ### Notification
 
 Follow the [notification steps](https://github.com/OT-TRAINING/Jenkins/wiki/07_Code_Quality#slack-and-email-notification) from [Code Quality Lab](https://github.com/OT-TRAINING/Jenkins/wiki/07_Code_Quality)
+
+
+
+<br /> <br />
+
+### **<ins>Previous</ins>**: [Code Quality](https://github.com/OT-TRAINING/Jenkins/wiki/07_Code_Quality) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Pipeline Section](https://github.com/OT-TRAINING/Jenkins/wiki/09_Pipeline_Section)
