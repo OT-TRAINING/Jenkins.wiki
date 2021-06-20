@@ -48,33 +48,57 @@ cat ~/.ssh/id_rsa
 
 - Go to jenkins dashboard –> credentials –> Global credentials –> add credentials , select and enter all the credentials as shown below and click ok.
 
+<br />
+
 ![](https://devopscube.com/wp-content/uploads/2016/04/6.png)
+
+<br />
 
 - Head over to Jenkins dashboard –> Manage Jenkins –> Manage Nodes
 
 - Select new node option
 
+<br />
+
 ![](https://devopscube.com/wp-content/uploads/2016/04/1-1.png)
+
+<br />
 
 - Give it a name, select the “permanent agent” option, and click ok.
 
+<br />
+
 ![](https://devopscube.com/wp-content/uploads/2016/04/2-1.png)
+
+<br />
 
 - Enter the details as shown in the image below and save it. Change the values accordingly
 
+<br />
+
 ![](https://devopscube.com/wp-content/uploads/2016/04/3-1.png)
+
+<br />
 
 ### Restricting slave for one job at a time.
 
 - Go to Manage Jenkins > Manage, Nodes and Clouds and select the slave which we have added
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-slaves.png)
+
+<br />
 
 - Click on the Configure button on the left-hand side
 
 - Check the "# of executors" value should be 1
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-slave-executors.png)
+
+<br />
 
 ### Jenkins Job to print Node name
 
@@ -82,7 +106,11 @@ cat ~/.ssh/id_rsa
 
 - Go to Build and add step "Execute Shell"
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-slave-execute-shell.png)
+
+<br />
 
 - Paste this snippet in the "Execute Shell" block
 
@@ -95,13 +123,21 @@ echo "${NODE_NAME}"
 
 - Go to Manage Jenkins > Manage, Nodes and Clouds and select the slave which we have added
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-slaves.png)
+
+<br />
 
 - Click on the Configure button on the left-hand side
 
 - Change the availability settings like this
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-slave-uptime.png)
+
+<br />
 
 ## Advance
 
@@ -109,7 +145,11 @@ echo "${NODE_NAME}"
 
 - We have to install the "ec2" plugin in Jenkins. Go to Manage Jenkins > Manage Plugins and click on the available tab.
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-plugin-available.png)
+
+<br />
 
 - Search for ec2 and install it without restart
 
@@ -123,13 +163,21 @@ http://your_jenkins_url:8080/restart
 
 - Go to Manage Jenkins > Manage, Nodes and Clouds and click on Configure Clouds > Amazon EC2
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-ec2-slave.png)
+
+<br />
 
 - Create a freestyle job with the name "Dynamic Slave"
 
 - Go to Build and add step "Execute Shell"
 
+<br />
+
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-slave-execute-shell.png)
+
+<br />
 
 - Paste this snippet in the "Execute Shell" block
 
@@ -139,5 +187,7 @@ echo "${NODE_NAME}"
 ```
 
 - Restrict Jenkins to new cloud slave of EC2, like this
+
+<br />
 
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-ec2-restrict.png)
