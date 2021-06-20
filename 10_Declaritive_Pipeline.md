@@ -13,6 +13,8 @@ In this lab we will create a Jenkins Declarative Pipeline for CI  :
 
 - Create a pipeline Jenkins Job with "Declarative Pipeline CI" and add this snippet
 
+<br />
+
 ```groovy
 pipeline {
     agent any
@@ -26,9 +28,13 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Code Stability check-in Pipeline
 
 - Configure the pipeline with this code
+
+<br />
 
 ```groovy
 pipeline {
@@ -48,9 +54,13 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Code Quality check in Pipeline
 
 - Configure the pipeline with this code
+
+<br />
 
 ```groovy
 pipeline {
@@ -76,9 +86,13 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Code Coverage check-in Pipeline
 
 - Configure the pipeline with this code
+
+<br />
 
 ```groovy
 pipeline {
@@ -110,7 +124,11 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Adding Email and Slack Notifications
+
+<br />
 
 ```groovy
 pipeline {
