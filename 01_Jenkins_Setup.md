@@ -137,6 +137,8 @@ You will get the initial Administrator password from the above command output
 
 Sample Output - 
  
+<br />
+
 ```
 *************************************************************
 *************************************************************
@@ -153,6 +155,8 @@ This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
 *************************************************************
 *************************************************************
 ```
+
+<br />
 
 Follow the above [Jenkins steps](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#configure-jenkins) to Configure Jenkins. 
 
