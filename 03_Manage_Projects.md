@@ -89,7 +89,7 @@ In this lab we will explore how we can manage Project in Jenkins :
 
 <br />
 
-![](https://github.com/OT-TRAINING/Jenkins/blob/main/master/screenshots/jenkins-build-now.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-build-now.png)
 
 <br />
 
