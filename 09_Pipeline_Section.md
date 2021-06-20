@@ -21,6 +21,8 @@ In this lab we will create a Jenkins Declarative Pipeline exploring basic elemen
 
 - Configure the job and go to the "Pipeline" section and paste this snippet
 
+<br />
+
 ```groovy
 pipeline {
     agent any
@@ -34,6 +36,8 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Parameter in Jenkins Pipeline
 
 - Configure the Job and Add paramater in Jenkins with "NAME"
@@ -45,6 +49,8 @@ pipeline {
 <br />
 
 - Go to the "Pipeline" section and paste this snippet
+
+<br />
 
 ```groovy
 pipeline {
@@ -59,6 +65,8 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Printing Secret in Jenkins Pipeline
 
 - Create a credential in Jenkins with secret text.
@@ -70,6 +78,8 @@ pipeline {
 <br />
 
 - Add another stage to print credentials
+
+<br />
 
 ```groovy
 pipeline {
@@ -91,9 +101,13 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Job Success and Failure Input
 
 - Go to the "Pipeline" section and paste this snippet
+
+<br />
 
 ```groovy
 pipeline {
@@ -127,9 +141,13 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Pipeline Post Analysis
 
 - Go to the "Pipeline" section and paste this snippet
+
+<br />
 
 ```groovy
 pipeline {
@@ -171,6 +189,8 @@ pipeline {
 }
 ```
 
+<br />
+
 ### Pipeline Execution at every 5 minutes
 
 - Configure the job and go to build triggers and these setting
@@ -182,6 +202,8 @@ pipeline {
 <br />
 
 - Go to the "Pipeline" section and paste this snippet
+
+<br />
 
 ```groovy
 pipeline {
@@ -225,3 +247,5 @@ pipeline {
     }
 }
 ```
+
+<br />
