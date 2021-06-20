@@ -13,6 +13,8 @@ In this lab we will create a Jenkins Scripted Pipeline for CI  :
 
 - Create a pipeline Jenkins Job with "Scripted Pipeline CI" and add this snippet
 
+<br />
+
 ```groovy
 node("master") {
     codeCheckout(
@@ -29,9 +31,13 @@ def codeCheckout(gitUrl, gitBranch) {
 }
 ```
 
+<br />
+
 ### Code Stability Checks
 
 - Configure "Scripted Pipeline CI" and add this snippet
+
+<br />
 
 ```groovy
 node("master") {
@@ -56,9 +62,13 @@ def codeStability(dir) {
 }
 ```
 
+<br />
+
 ### Code Quality Checks
 
 - Configure "Scripted Pipeline CI" and add this snippet
+
+<br />
 
 ```groovy
 node("master") {
@@ -91,9 +101,13 @@ def codeQuality(dir) {
 }
 ```
 
+<br />
+
 ### Code Coverage Checks
 
 - Configure "Scripted Pipeline CI" and add this snippet
+
+<br />
 
 ```groovy
 node("master") {
@@ -134,9 +148,13 @@ def codeCoverage(dir) {
 }
 ```
 
+<br />
+
 ### Main Function
 
 - Configure "Scripted Pipeline CI" and add this snippet
+
+<br />
 
 ```groovy
 node("master") {
@@ -184,3 +202,5 @@ def codeCoverage(dir) {
     }
 }
 ```
+
+<br />
