@@ -56,9 +56,9 @@ Access the service on http://<server_ip>:8080
 
 ### Configure Jenkins
 
-You should see the Unlock Jenkins screen, which displays the location of the initial password:
+You should see the Unlock Jenkins screen, which displays the location of the initial password: <br /> <br />
 
-<img src="https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png" width="80%" height="80%"/>
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png) <br /> <br />
 
 In the terminal window, use the cat command to display the password:
 
@@ -67,13 +67,13 @@ In the terminal window, use the cat command to display the password:
 sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 ```
 
-The next screen presents the option of installing suggested plugins or selecting specific plugins:
+The next screen presents the option of installing suggested plugins or selecting specific plugins: <br /> <br />
 
-![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/customize_jenkins_screen_two.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/customize_jenkins_screen_two.png) <br /> <br />
 
-We’ll click the Install suggested plugins option, which will immediately begin the installation process:
+We’ll click the Install suggested plugins option, which will immediately begin the installation process: <br /> <br />
 
-![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins_plugin_install_two.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins_plugin_install_two.png) <br /> <br />
 
 ## Installing Maven
 
@@ -120,9 +120,9 @@ Once docker is installed we can create a Jenkins container
 docker run --name jenkins-training -p 8080:8080 -p 50000:50000 -v /var/jenkins_home jenkins/jenkins
 ```
 
-Access the service on http://<server_ip>:8080
+Access the service on http://<server_ip>:8080 <br /> <br />
 
-![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png)
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png) <br /> <br />
 
 You will get the initial Administrator password from the above command output
 
