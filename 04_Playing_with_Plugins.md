@@ -199,3 +199,9 @@ http://your_jenkins_url:8080/restart
 <br />
 
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-build-with-parms-branch.png?raw=true)
+
+
+
+<br /> <br />
+
+### **<ins>Previous</ins>**: [Manage Projects](https://github.com/OT-TRAINING/Jenkins/wiki/03_Manage_Projects) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Authentication and Authorization](https://github.com/OT-TRAINING/Jenkins/wiki/05_Authentication_and_Authorization)
