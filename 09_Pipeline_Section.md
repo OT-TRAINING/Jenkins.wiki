@@ -254,4 +254,4 @@ pipeline {
 
 <br /> <br />
 
-### **<ins>Previous</ins>**: [Continous Integration](https://github.com/OT-TRAINING/Jenkins/wiki/08_Continous_Integration) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Declaritive Pipeline](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline)
+### **<ins>Previous</ins>**: [Continous Integration](https://github.com/OT-TRAINING/Jenkins/wiki/08_Continous_Integration) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Declaritive Pipeline](https://github.com/OT-TRAINING/Jenkins/wiki/10_Declaritive_Pipeline)
