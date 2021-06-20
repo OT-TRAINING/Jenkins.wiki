@@ -66,6 +66,7 @@ In the terminal window, use the cat command to display the password:
 ```shell
 sudo cat /var/lib/jenkins/secrets/initialAdminPassword
 ```
+<br />
 
 The next screen presents the option of installing suggested plugins or selecting specific plugins: <br /> <br />
 
@@ -102,17 +103,21 @@ sudo apt-get install \
 curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
 ```
 
+<br />
+
 ```shell
 sudo add-apt-repository \
    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
    $(lsb_release -cs) \
    stable"
-```
+``` 
+<br />
 
 ```shell
 sudo apt-get update
 sudo apt-get install docker-ce docker-ce-cli containerd.io
 ```
+<br />
 
 Once docker is installed we can create a Jenkins container
 
