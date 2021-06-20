@@ -54,6 +54,8 @@ sudo systemctl start jenkins
 
 Access the service on http://<server_ip>:8080
 
+### Configure Jenkins
+
 You should see the Unlock Jenkins screen, which displays the location of the initial password:
 
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png)
@@ -114,7 +116,34 @@ sudo apt-get install docker-ce docker-ce-cli containerd.io
 Once docker is installed we can create a Jenkins container
 
 ```shell
-docker run --name jenkins-training -p 8080:8080 -p 50000:50000 -v /var/jenkins_home jenkins
+docker run --name jenkins-training -p 8080:8080 -p 50000:50000 -v /var/jenkins_home jenkins/jenkins
 ```
+
+Access the service on http://<server_ip>:8080
+
+![]()
+
+You will get the initial Administrator password from the above command output
+
+Sample Output - 
+ 
+```
+*************************************************************
+*************************************************************
+*************************************************************
+
+Jenkins initial setup is required. An admin user has been created and a password generated.
+Please use the following password to proceed to installation:
+
+04da4e5242342934823423842c5ec2
+
+This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
+
+*************************************************************
+*************************************************************
+*************************************************************
+```
+
+Follow the above [steps](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installation-on-linuxdebian-system) to configure & setup Jenkins 
 
 **Note:- 50000 port is for JNLP connection**
