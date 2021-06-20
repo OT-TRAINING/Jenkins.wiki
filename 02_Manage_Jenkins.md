@@ -33,6 +33,7 @@ In this lab we will explore how we can update Jenkins settings to better utilize
     line-height: 40px;
 }
 ```
+
 <br />
 
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/theme-css.png)
