@@ -121,7 +121,7 @@ docker run --name jenkins-training -p 8080:8080 -p 50000:50000 -v /var/jenkins_h
 
 Access the service on http://<server_ip>:8080
 
-![]()
+![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/unlock-jenkins.png)
 
 You will get the initial Administrator password from the above command output
 
@@ -144,6 +144,6 @@ This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
 *************************************************************
 ```
 
-Follow the above [steps](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#installation-on-linuxdebian-system) to configure & setup Jenkins 
+Follow the above [Jenkins steps](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#configure-jenkins) to Configure Jenkins. 
 
 **Note:- 50000 port is for JNLP connection**
