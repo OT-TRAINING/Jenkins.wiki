@@ -260,3 +260,9 @@ cd SampleJavaWebApp; mvn clean package
 <br />
 
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-string-build-with-parameters.png)
+
+
+
+<br /> <br />
+
+### **<ins>Previous</ins>**: [Manage Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Playing with Plugins](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins)
