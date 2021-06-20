@@ -101,3 +101,7 @@ Please find below Jenkins labs with respective sub-topics.
     - [Code Quality Checks](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline#code-quality-checks)
     - [Code Coverage Checks](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline#code-coverage-checks)
     - [Main Function](https://github.com/OT-TRAINING/Jenkins/wiki/11_Scripted_Pipeline#main-function)
+
+<br /> <br />
+
+### &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Manage Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins)
