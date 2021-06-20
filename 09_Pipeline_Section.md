@@ -180,6 +180,7 @@ pipeline {
 ![](https://github.com/OT-TRAINING/Jenkins/blob/main/screenshots/jenkins-build-periodically.png)
 
 <br />
+
 - Go to the "Pipeline" section and paste this snippet
 
 ```groovy
