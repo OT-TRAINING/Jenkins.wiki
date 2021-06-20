@@ -161,3 +161,7 @@ This may also be found at: /var/jenkins_home/secrets/initialAdminPassword
 Follow the above [Jenkins steps](https://github.com/OT-TRAINING/Jenkins/wiki/01_Jenkins_Setup#configure-jenkins) to Configure Jenkins. 
 
 **Note:- 50000 port is for JNLP connection**
+
+
+Previous:[Introduction](https://github.com/OT-TRAINING/Jenkins/wiki)
+Next:[Manage Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins)
