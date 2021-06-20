@@ -162,6 +162,6 @@ Follow the above [Jenkins steps](https://github.com/OT-TRAINING/Jenkins/wiki/01_
 
 **Note:- 50000 port is for JNLP connection**
 
-
+<br /> <br />
 
 **<ins>Previous</ins>**: [Introduction](https://github.com/OT-TRAINING/Jenkins/wiki) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Manage Jenkins](https://github.com/OT-TRAINING/Jenkins/wiki/02_Manage_Jenkins)
