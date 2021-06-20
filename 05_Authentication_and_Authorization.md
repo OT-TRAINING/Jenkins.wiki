@@ -104,4 +104,4 @@ http://your_jenkins_url:8080/restart
 
 <br /> <br />
 
-### **<ins>Previous</ins>**: [Playing with Plugins](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Agents](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents)
+### **<ins>Previous</ins>**: [Playing with Plugins](https://github.com/OT-TRAINING/Jenkins/wiki/04_Playing_with_Plugins) &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; **<ins>Next</ins>**: [Agents](https://github.com/OT-TRAINING/Jenkins/wiki/06_Agents)
